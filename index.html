@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Práctica 6 · Encuentro Sincrónico – ESDU</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <header>
+    <img
+      src="https://esdu.ffyl.uncu.edu.ar/pluginfile.php/1/theme_adaptable/logo/1710238677/Logo_Esdu_Extendido.png"
+      alt="Logo ESDU"
+      class="logo"
+    />
+    <h1>Encuentro Sincrónico · Práctica 6</h1>
+    <button id="menu-btn" aria-label="Abrir menú">☰</button>
+    <nav id="menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#momentos">Momentos</a>
+      <a href="#taller">Taller IA</a>
+      <a href="#analisis">Análisis</a>
+      <a href="#cierre">Cierre</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <h2>Transformación pedagógica fundamentada con IA</h2>
+    <blockquote>
+      “La práctica reflexiva no consiste en acumular experiencias, sino en construir esquemas de acción y pensamiento que orienten decisiones pedagógicas fundamentadas.” — Philippe Perrenoud
+    </blockquote>
+    <a href="https://bit.ly/esdu-meet" target="_blank" class="btn accent">🔗 Unirse al encuentro</a>
+  </section>
+
+  <!-- MOMENTOS -->
+  <section id="momentos" class="section">
+    <h2>Estructura del Encuentro (90 min)</h2>
+    <p>El encuentro articula cinco momentos que integran reflexión, experimentación y análisis.</p>
+    <div class="timeline">
+      <div class="timeline-item"><strong>1️⃣ Bienvenida</strong><br />Repaso integrador y activación lúdica.</div>
+      <div class="timeline-item"><strong>2️⃣ Ecosistemas IA</strong><br />Exploración de entornos IA disponibles.</div>
+      <div class="timeline-item"><strong>3️⃣ Taller IA</strong><br />Experimentación creativa colaborativa.</div>
+      <div class="timeline-item"><strong>4️⃣ Análisis</strong><br />Reflexión individual asistida por IA.</div>
+      <div class="timeline-item"><strong>5️⃣ Cierre</strong><br />Síntesis y proyección al texto paralelo.</div>
+    </div>
+  </section>
+
+  <!-- TALLER -->
+  <section id="taller" class="section">
+    <h2>Taller Lúdico con Inteligencia Artificial</h2>
+    <p>Elegí dos de estos experimentos y descubrí nuevas formas de pensar con IA.</p>
+    <div class="cards">
+      <div class="card" data-modal="exp1">🎨 <strong>Metáfora Visual</strong><br />Creá una imagen conceptual.</div>
+      <div class="card" data-modal="exp2">💬 <strong>Diálogo Socrático</strong><br />Dejá que la IA te cuestione.</div>
+      <div class="card" data-modal="exp3">👁 <strong>Perspectiva Extraña</strong><br />Analizá desde otra mirada.</div>
+      <div class="card" data-modal="exp4">🎵 <strong>Canción Pedagógica</strong><br />Convertí tu práctica en música.</div>
+    </div>
+  </section>
+
+  <!-- MODALES -->
+  <div id="exp1" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>🎨 Metáfora Visual</h3>
+      <p>Crea una imagen metafórica que represente tu práctica pedagógica.</p>
+      <p><strong>Herramientas:</strong> Ideogram, DALL·E, Gemini.</p>
+      <p><strong>Prompt:</strong><br />“Crea una ilustración educativa que exprese cómo el docente actúa como mediador del pensamiento colectivo.”</p>
+    </div>
+  </div>
+
+  <div id="exp2" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>💬 Diálogo Socrático</h3>
+      <p>Pedile a la IA que te formule preguntas provocadoras sobre tu propuesta.</p>
+      <p><strong>Prompt:</strong><br />“He diseñado esta práctica docente: [descripción]. En lugar de sugerencias, haceme 5 preguntas socráticas que me ayuden a repensar mi enfoque.”</p>
+    </div>
+  </div>
+
+  <div id="exp3" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>👁 Perspectiva Extraña</h3>
+      <p>Pedile a la IA que analice tu práctica desde la mirada de Freire o de un estudiante del 2050.</p>
+      <p><strong>Prompt:</strong><br />“Analizá esta práctica desde la perspectiva de un estudiante del futuro. ¿Qué valores y desafíos ves?”</p>
+    </div>
+  </div>
+
+  <div id="exp4" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>🎵 Canción Pedagógica</h3>
+      <p>Usá Suno AI para transformar tu práctica en una canción educativa.</p>
+      <p><strong>Prompt:</strong><br />“Crea una canción folk sobre una docencia colaborativa y reflexiva que promueva aprendizaje significativo.”</p>
+    </div>
+  </div>
+
+  <!-- ANALISIS -->
+  <section id="analisis" class="section">
+    <h2>Análisis Profundo y Reflexión</h2>
+    <p>Analizá tu práctica desde los marcos del Módulo 2 utilizando IA como interlocutor crítico.</p>
+    <button class="collapsible">📍 Preguntas Guía</button>
+    <div class="content">
+      <ul>
+        <li>¿Cómo reconocés la diversidad y el aprendizaje profundo?</li>
+        <li>¿Qué medios moldean la experiencia educativa?</li>
+        <li>¿Dónde podría la IA enriquecer sin reemplazar la agencia docente?</li>
+      </ul>
+    </div>
+    <a href="https://bit.ly/esdu-doc-colab" target="_blank" class="btn">📄 Documento colaborativo</a>
+  </section>
+
+  <!-- CIERRE -->
+  <section id="cierre" class="section">
+    <h2>Cierre y Proyección</h2>
+    <blockquote>
+      “La inteligencia de las máquinas es una simulación; la agencia humana implica intención, ética y responsabilidad.” — Ferrarelli (2024)
+    </blockquote>
+    <p>Compartí en el chat una palabra que sintetice tu experiencia: <em>curiosidad, diálogo, mediación, transformación…</em></p>
+    <a href="https://esdu.ffyl.uncu.edu.ar/mod/book/view.php?id=492" target="_blank" class="btn accent">📘 Continuar con la Práctica 6</a>
+  </section>
+
+  <footer>
+    © 2025 · Especialización en Docencia Universitaria – Universidad Nacional de Cuyo · Módulo 2
+  </footer>
+</body>
+</html>
